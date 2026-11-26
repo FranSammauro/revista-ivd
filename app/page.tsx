@@ -4,7 +4,7 @@ import { getAllArticles, getFeaturedArticles, CATEGORIES } from '@/lib/articles'
 import { getCategoryIcon } from '@/components/icons'
 import { ArrowRight, ChevronRight } from 'lucide-react'
 
-{/* solvin bug of cache? 2 */}
+{/* solvin bug of cache? 3 */}
 export const dynamic = 'force-dynamic'
 export default async function Home() {
   const [featured, all] = await Promise.all([getFeaturedArticles(), getAllArticles()])
